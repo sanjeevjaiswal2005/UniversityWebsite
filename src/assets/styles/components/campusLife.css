@@ -1,0 +1,266 @@
+/* campusLife.css */
+.campus-life-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+.campus-life-content {
+  flex: 1;
+}
+
+/* Hero Section */
+.campus-hero {
+  position: relative;
+  padding: 8rem 0;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+}
+
+.campus-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(26, 54, 93, 0.7);
+  z-index: -1;
+}
+
+.campus-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  font-weight: 300;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Facilities Navigation */
+.facilities-nav {
+  background-color: #1a365d;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.facility-tabs {
+  display: flex;
+  overflow-x: auto;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.tab-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.tab-btn.active {
+  background-color: #e53e3e;
+}
+
+/* Facility Showcase */
+.facility-showcase {
+  padding: 4rem 0;
+  background-color: #f8f9fa;
+}
+
+.facility-content {
+  display: none;
+  gap: 3rem;
+  align-items: center;
+}
+
+.facility-content.active {
+  display: flex;
+}
+
+.facility-image {
+  flex: 1;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.facility-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.facility-image:hover img {
+  transform: scale(1.03);
+}
+
+.facility-details {
+  flex: 1;
+}
+
+.facility-details h2 {
+  font-size: 2rem;
+  color: #1a365d;
+  margin-bottom: 1rem;
+}
+
+.facility-description {
+  font-size: 1.1rem;
+  color: #4a5568;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.facility-features {
+  columns: 2;
+  column-gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.facility-features li {
+  margin-bottom: 0.8rem;
+  color: #2d3748;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.facility-features li::before {
+  content: '✓';
+  color: #e53e3e;
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+.explore-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #e53e3e;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.explore-btn:hover {
+  color: #c53030;
+  gap: 0.8rem;
+}
+
+/* Campus Gallery */
+.campus-gallery {
+  padding: 4rem 0;
+  background-color: white;
+}
+
+.campus-gallery h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #1a365d;
+  margin-bottom: 2rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.gallery-item {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  aspect-ratio: 1/1;
+}
+
+.gallery-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .facility-content {
+    flex-direction: column;
+  }
+  
+  .facility-features {
+    columns: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .campus-hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .facility-tabs {
+    padding: 0.5rem 1rem;
+  }
+  
+  .tab-btn {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+
+  }
+}
+
+@media (max-width: 480px) {
+  .campus-hero {
+    padding: 6rem 0;
+  }
+  
+  .campus-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .facility-details h2 {
+    font-size: 1.8rem;
+  }
+}

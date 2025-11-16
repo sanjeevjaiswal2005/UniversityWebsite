@@ -1,0 +1,349 @@
+/* admissions.css */
+.admissions-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+.admissions-content {
+  flex: 1;
+}
+
+/* Hero Section */
+.admissions-hero {
+  position: relative;
+  padding: 8rem 0;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+}
+
+.admissions-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(26, 54, 93, 0.7);
+  z-index: -1;
+}
+
+.admissions-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  font-weight: 300;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-cta {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: #e53e3e;
+  color: white;
+  font-weight: 600;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+}
+
+.hero-cta:hover {
+  background-color: #c53030;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Paths Section */
+.admission-paths {
+  padding: 5rem 0;
+  background-color: #f8f9fa;
+}
+
+.admission-paths h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #1a365d;
+  margin-bottom: 3rem;
+}
+
+.paths-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.path-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.path-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.path-icon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.path-card h3 {
+  font-size: 1.3rem;
+  color: #1a365d;
+  margin-bottom: 1rem;
+}
+
+.path-card p {
+  color: #4a5568;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.path-link {
+  color: #e53e3e;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.path-link:hover {
+  color: #c53030;
+}
+
+/* Timeline Section */
+.admission-timeline {
+  padding: 5rem 0;
+  background-color: white;
+}
+
+.admission-timeline h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #1a365d;
+  margin-bottom: 1rem;
+}
+
+.timeline-subtitle {
+  text-align: center;
+  color: #4a5568;
+  margin-bottom: 3rem;
+  font-size: 1.1rem;
+}
+
+.timeline-steps {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.timeline-steps::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 20px;
+  width: 4px;
+  height: 100%;
+  background-color: #e2e8f0;
+}
+
+.timeline-step {
+  display: flex;
+  margin-bottom: 3rem;
+  position: relative;
+  align-items: flex-start;
+}
+
+.timeline-step:last-child {
+  margin-bottom: 0;
+}
+
+.step-number {
+  width: 40px;
+  height: 40px;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin-right: 1.5rem;
+  flex-shrink: 0;
+  position: relative;
+  border: 3px solid;
+  z-index: 1;
+}
+
+.step-content {
+  flex: 1;
+  padding-top: 0.5rem;
+}
+
+.step-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.step-content h3 {
+  font-size: 1.3rem;
+  color: #1a365d;
+}
+
+.step-content p {
+  color: #4a5568;
+  line-height: 1.6;
+}
+
+.status-badge {
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.step-date {
+  font-size: 0.9rem;
+  color: #718096;
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+/* CTA Section */
+.admission-cta {
+  padding: 5rem 0;
+  background-color: #1a365d;
+  color: white;
+  text-align: center;
+}
+
+.cta-content h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.cta-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.cta-button {
+  padding: 1rem 2rem;
+  border-radius: 4px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.cta-button.primary {
+  background-color: #e53e3e;
+  color: white;
+}
+
+.cta-button.primary:hover {
+  background-color: #c53030;
+  transform: translateY(-3px);
+}
+
+.cta-button.secondary {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.cta-button.secondary:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .admissions-hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .step-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .status-badge {
+    align-self: flex-start;
+  }
+  
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .admissions-hero {
+    padding: 6rem 0;
+  }
+  
+  .admissions-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .hero-cta {
+    padding: 0.8rem 1.5rem;
+  }
+  
+  .timeline-steps::before {
+    left: 20px;
+  }
+  
+  .timeline-step {
+    padding-left: 60px;
+  }
+  
+  .step-number {
+    position: absolute;
+    left: 0;
+  }
+}

@@ -1,0 +1,91 @@
+.convocation-banner {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 3rem 8%;
+  margin: 2rem 0;
+}
+
+.convocation-content {
+  flex: 1;
+  padding-right: 3rem;
+}
+
+.convocation-content h2 {
+  font-size: 2.2rem;
+  color: #1a365d;
+  margin-bottom: 1rem;
+}
+
+.convocation-content p {
+  color: #4a5568;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.convocation-cta {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.enquire-btn, .register-btn {
+  padding: 0.8rem 2rem;
+  border-radius: 5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.enquire-btn {
+  background: #e53e3e;
+  color: white;
+  border: none;
+}
+
+.enquire-btn:hover {
+  background: #c53030;
+}
+
+.register-btn {
+  background: transparent;
+  border: 2px solid #e53e3e;
+  color: #e53e3e;
+}
+
+.register-btn:hover {
+  background: #e53e3e;
+  color: white;
+}
+
+.convocation-image {
+  flex: 1;
+}
+
+.convocation-image img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 992px) {
+  .convocation-banner {
+    padding: 3rem 5%;
+  }
+}
+
+@media (max-width: 768px) {
+  .convocation-banner {
+    flex-direction: column;
+    padding: 2rem 5%;
+  }
+  
+  .convocation-content {
+    padding-right: 0;
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+  
+  .convocation-cta {
+    justify-content: center;
+  }
+}
